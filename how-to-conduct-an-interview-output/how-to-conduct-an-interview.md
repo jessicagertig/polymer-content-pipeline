@@ -5,6 +5,12 @@ slug: how-to-conduct-an-interview
 metaDescription: Learn how to conduct an interview with structure, the right questions, and a debrief that leads to a confident hiring decision. A guide for hiring managers.
 mainImageAlt: A hiring manager conducting a job interview across a table from a candidate in a modern office setting
 
+Most job interviews are improvised — and you can usually feel it on both sides of the table. The hiring manager scans the resume the night before, walks in with a rough idea of what to ask, and wings the rest of the conversation. [According to Gallup](https://www.hrdive.com/news/interviews-important-candidate-experience/731197/), 44% of workers said the interviews they had with the people who hired them had the most influence on their decision to accept the job offer. That is too much weight to put on a conversation held without a plan.
+
+A structured interview is one in which the same questions are asked in the same order to every candidate, scored against criteria written before the first conversation begins. That discipline is what separates an interview that produces reliable evidence from one that produces a feeling.
+
+This guide covers how to conduct an interview from preparation through debrief: how to build a scorecard, write your questions, open and run the conversation, close it well, and turn what you heard into a decision you can defend.
+
 ## Why most interviews underdeliver
 
 The interview is the moment in the hiring process that candidates remember most. [According to Gallup](https://www.hrdive.com/news/interviews-important-candidate-experience/731197/), 44% of workers said the interviews they had with the people who hired them had the most influence on their decision to accept the job offer. And yet most interviews are improvised — a resume scan the night before, a rough idea of what to ask, and a lot of winging it in the room.
