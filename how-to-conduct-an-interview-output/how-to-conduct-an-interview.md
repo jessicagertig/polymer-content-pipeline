@@ -31,7 +31,7 @@ Everything that makes an interview reliable happens before you meet the candidat
 
 A scorecard is a document that lists the skills, behaviors, and experience the role requires, with a scale for rating each one. The purpose is to make the evaluation concrete before the pressure of the moment sets in. Without a scorecard, interviewers fall back on impressions — how confident the candidate seemed, whether the conversation flowed easily — which vary by interviewer and shift with mood. With one, every interviewer enters the room knowing exactly what they are looking for and how to rate what they find.
 
-Build the scorecard from the job description. Pull out the five to eight requirements the role depends on most. Write each one as a behavior or skill, not a credential. "Has managed a team of three or more engineers" is a criterion. "Leadership" is not. For each criterion, write a short description of what a strong answer looks like, a mediocre one, and a weak one. That description becomes your rating guide.
+Start with the job description and pull out the five to eight requirements the role depends on most. Write each one as a behavior or skill, not a credential. "Has managed a team of three or more engineers" is a criterion. "Leadership" is not. For each criterion, write a short description of what a strong answer looks like, a mediocre one, and a weak one. That description becomes your rating guide.
 
 When all interviewers use the same scorecard, you get comparable scores you can discuss in a debrief rather than a room full of people defending their gut reactions. The [behavioral interview scoring matrix guide](/blog/behavioral-interview-scoring-matrix) goes deep on how to build a rubric and use it consistently across a panel, with a template you can adapt to any role.
 
@@ -49,31 +49,31 @@ The first few minutes set the tone for everything that follows. A candidate who 
 
 Letting the candidate know about the notes is worth doing. A candidate who sees you writing and does not know why may interpret it as a negative signal and tighten up. Telling them in advance — something as simple as "I'll be taking notes so I can remember what we discuss" — removes that ambiguity entirely and shows the candidate that you are treating the conversation with care.
 
-Your posture, expression, and eye contact send signals from the moment the candidate walks in. Nod to show you are listening, but be careful about nodding in ways that signal approval or disapproval of a specific answer. You can inadvertently train candidates to tell you what they think you want to hear. Maintaining a neutral, attentive expression throughout is harder than it sounds, particularly when an answer surprises you.
+Your posture, expression, and eye contact matter here too: they signal attentiveness or indifference from the moment the candidate walks in. Nod to show you are listening, but be careful about nodding in ways that signal approval or disapproval of a specific answer. You can inadvertently train candidates to tell you what they think you want to hear. Maintaining a neutral, attentive expression throughout is harder than it sounds, particularly when an answer surprises you.
 
-Close your welcome by inviting the candidate to ask any quick clarifying questions before you begin, then move directly into your first question. A long warm-up conversation eats into the time you need for structured questions, which is where the real information lives.
+Close your welcome by inviting the candidate to ask any quick clarifying questions before you begin, then move directly into your first question. Keep the warm-up brief — a long one cuts into the time you need for structured questions, and those questions are where the reliable evidence is.
 
 ## How to run the body of the interview
 
 A well-conducted interview follows a pattern sometimes described as the funnel technique: start broad, follow the thread, and gradually narrow until you understand the candidate's true level of experience and ownership. The opening question is wide enough for the candidate to choose what to surface. The follow-ups pursue it.
 
-### Ask, then listen
+### Ask, then listen and follow up
 
 Ask your first question, then stop talking. The goal is for the candidate to carry roughly 80% of the conversation. That ratio is harder to maintain than it sounds. Interviewers instinctively fill silence, ask the next question before the answer is fully developed, or start signaling where they want the conversation to go. Resist all three impulses. After a candidate finishes speaking, pause before you respond. A deliberate pause gives them space to add something they might have held back, and it gives you time to hear what they actually said rather than what you expected them to say.
 
-When an answer is vague or polished past the point of usefulness, follow up. "What specifically did you do in that situation?" and "What was the result?" are probes that cut through rehearsed language and get to actual behavior. Do not move on after a strong answer, either. Keep digging to understand what happened, what the candidate's specific contribution was, what they learned, and whether the result was repeatable. A candidate who answers all of those questions convincingly is showing real depth. A candidate who stumbles at the third follow-up is showing a real gap.
+Listening well also means knowing when to push — when an answer is vague or polished past the point of usefulness, follow up. "What specifically did you do in that situation?" and "What was the result?" are probes that cut through rehearsed language and get to actual behavior. Do not move on after a strong answer, either. Keep digging to understand what happened, what the candidate's specific contribution was, what they learned, and whether the result was repeatable. A candidate who answers all of those questions convincingly is showing real depth. A candidate who stumbles at the third follow-up is showing a real gap.
 
 ### Keep to your question order
 
 Stay on your prepared question set, in order, for every candidate. It is tempting to follow the conversation wherever it leads — a good answer about one topic can pull you toward something adjacent, and an interview that felt rich and wide-ranging may have covered only three topics instead of the full scorecard. That produces incomparable data. When one candidate gets questions about leadership and another gets questions about execution, you have no basis for comparison on either dimension.
 
-Supplemental questions, the ones you wrote after reading the resume, belong at the end, after the core set is complete. That way, every candidate gets the same foundation, and you still have room to explore what is specific to them. If you run out of time and have to drop something, drop a supplemental question, never a core one.
+The supplemental questions you wrote after reading the resume belong at the end, after the core set is complete. That way, every candidate gets the same foundation, and you still have room to explore what is specific to them. If you run out of time and have to drop something, drop a supplemental question, never a core one.
 
 ### Take detailed notes
 
 Write down what the candidate said, not your impression of it. "Managed a team of four engineers through a platform migration, with the project delivered two weeks ahead of schedule" is a note. "Seemed experienced" is not. Notes tied to specific statements and behaviors are what make a debrief useful. Notes tied only to impressions turn the debrief into a disagreement about feelings.
 
-Tie each note to a criterion on your scorecard as you go. When the debrief comes, you will want to be able to say: here is what this candidate said, here is the criterion it relates to, and here is why I rated it the way I did. That level of specificity is possible only when you captured it in the room. Memory, even a few hours later, is less reliable than it feels — interviewers who rely on recollection rather than notes tend to remember their overall impression and fill in the specifics to match it.
+As you write, tie each note to a criterion on your scorecard. When the debrief comes, you will want to be able to say: here is what this candidate said, here is the criterion it relates to, and here is why I rated it the way I did. That level of specificity is possible only when you captured it in the room. Memory, even a few hours later, is less reliable than it feels — interviewers who rely on recollection rather than notes tend to remember their overall impression and fill in the specifics to match it.
 
 ## How to close the interview
 
@@ -87,17 +87,17 @@ After questions, tell the candidate what happens next: when they can expect to h
 
 Run the debrief as soon as possible after the interview — the same day, ideally within a few hours. The longer you wait, the more individual memories dull into general impressions and the more a single strong voice early in the discussion pulls the rest of the room toward its conclusion.
 
-Ask every interviewer to submit their scorecard independently before the group convenes. When people score independently first, the debrief becomes a discussion of evidence. When they score together in the room, the first person to speak sets the direction and the rest tend to follow. With independent scores in hand, start the debrief by asking everyone to share the evidence they captured, criterion by criterion, before anyone states a recommendation. Disagreements at that point are about the evidence, which is a productive argument. Disagreements about whether someone "seemed" right are not.
+Run that debrief the same way you ran the interview — ask every interviewer to submit their scorecard independently before the group convenes. When people score independently first, the debrief becomes a discussion of evidence. When they score together in the room, the first person to speak sets the direction and the rest tend to follow. With independent scores in hand, start the debrief by asking everyone to share the evidence they captured, criterion by criterion, before anyone states a recommendation. Disagreements at that point are about the evidence, which is a productive argument. Disagreements about whether someone "seemed" right are not.
 
-Record the outcome with enough specificity to explain the decision later. That means noting which criteria the candidate met, which they did not, and what evidence supported each rating. That record protects the company if the decision is challenged, keeps the evaluation method consistent across future hires, and gives the next interviewer who takes on the role something concrete to work from.
+Record the outcome with enough specificity to explain it later. That means noting which criteria the candidate met, which they did not, and what evidence supported each rating. That record protects the company if the decision is challenged, keeps the evaluation method consistent across future hires, and gives the next interviewer who takes on the role something concrete to work from.
 
 ## Multi-stage interviews: dividing the work
 
 Most hiring processes have more than one interview stage. The question is how to divide the evaluation across them without repeating yourself — or, worse, without every interviewer asking the same questions and mistaking that redundancy for thoroughness.
 
-Assign a clear purpose to each stage. A first interview might cover role-specific skills and work history. A second might focus on how the candidate collaborates, handles conflict, or makes decisions under pressure. A third, with a senior stakeholder, might assess strategic thinking or cultural alignment. Each stage should produce evidence the others do not, and each interviewer should know which criteria they own before they walk in.
+The answer is to assign a clear purpose to each stage. A first interview might cover role-specific skills and work history. A second might focus on how the candidate collaborates, handles conflict, or makes decisions under pressure. A third, with a senior stakeholder, might assess strategic thinking or cultural alignment. Each stage should produce evidence the others do not, and each interviewer should know which criteria they own before they walk in.
 
-Panel interviews, where two or more interviewers are present at the same time, work best when roles are assigned in advance. One interviewer leads the questions; another takes detailed notes. Without that division, the panel becomes a conversation between the interviewers, and the candidate becomes a spectator. When everyone asks whatever comes to mind, the scorecard captures gaps rather than the full picture — no assigned criteria means no guarantee that every area gets covered.
+Within any single stage, panel interviews work best when roles are assigned in advance: one interviewer leads the questions while another takes detailed notes. Without that division, the panel becomes a conversation between the interviewers, and the candidate becomes a spectator. When everyone asks whatever comes to mind, the scorecard captures gaps rather than the full picture — no assigned criteria means no guarantee that every area gets covered.
 
 ## The hardest parts of conducting an interview
 
@@ -129,7 +129,7 @@ Detailed scorecards also take time to build. For roles you hire frequently, that
 
 When you prepare the evaluation before the conversation, ask the same core questions in the same order, listen more than you talk, and debrief on evidence rather than impressions, the interview becomes a reliable tool — one that tells you what you actually need to know. Candidates also experience it differently: a well-run interview signals that the organization is serious about the role and respectful of the people who apply, and candidates who see that are more likely to accept your offers.
 
-Polymer gives your whole hiring team one place to track candidates, share scored reviews, and keep every conversation and piece of feedback on record — so the debrief starts with evidence rather than memory. [Start your free trial here](https://www.polymer.co/free-trial).
+Polymer gives your whole hiring team one place to track candidates, share scored reviews, and keep every conversation and piece of feedback on record, and the debrief starts with evidence rather than memory. [Start your free trial here](https://www.polymer.co/free-trial).
 
 ## Frequently asked questions
 
