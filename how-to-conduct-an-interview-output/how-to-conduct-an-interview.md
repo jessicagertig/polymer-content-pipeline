@@ -13,11 +13,7 @@ This guide covers how to conduct an interview from preparation through debrief �
 
 ## Why most interviews underdeliver
 
-The interview is the moment in the hiring process that candidates remember most. [According to Gallup](https://www.hrdive.com/news/interviews-important-candidate-experience/731197/), 44% of workers said the interviews they had with the people who hired them had the most influence on their decision to accept the job offer. And yet most interviews are improvised — a resume scan the night before, a rough idea of what to ask, and a lot of winging it in the room.
-
-That improvisation has a cost. [Aptitude Research](https://www.aptituderesearch.com/research_report/key-trends-in-interviewing-2022/) found that 50% of companies have lost quality candidates due to a poor interview process. The gap between a well-run interview and a scrambled one comes down to preparation and a clear method.
-
-This guide covers how to prepare, what to ask, how to listen, how to close, and what to do after the candidate leaves.
+[Aptitude Research](https://www.aptituderesearch.com/research_report/key-trends-in-interviewing-2022/) found that 50% of companies have lost quality candidates due to a poor interview process — a gap that comes down to preparation and a clear method.
 
 ## What conducting an interview actually means
 
@@ -121,7 +117,7 @@ Nervousness is not evidence of incompetence. A visibly anxious candidate is unli
 
 ### Bias enters the conversation
 
-Interviewers are influenced by factors that have nothing to do with the job: how much they like the candidate personally, whether the candidate reminds them of a successful colleague, what order the candidate appeared in the day's schedule. The scorecard is your main defense against this, but it is not sufficient on its own. The [interview bias guide](/blog/interview-bias) covers the most common types and what to do about each one, including first impression bias, which forms in the first seconds of meeting someone and resists revision remarkably well.
+Interviewers are influenced by factors that have nothing to do with the job — how much they like the candidate personally, whether the candidate reminds them of a successful colleague, what order the candidate appeared in the day's schedule — and the scorecard is your main defense, though not a complete one. The [interview bias guide](/blog/interview-bias) covers the most common types and what to do about each one, including first impression bias, which forms in the first seconds of meeting someone and resists revision remarkably well.
 
 ## The trade-offs worth knowing
 
