@@ -1,0 +1,4 @@
+2026-12-01 14:17:56,788 | INFO    | connectors.indexing | IndexNow: submitted 2 URLs → HTTP 200
+2026-12-01 14:17:56,795 | INFO    | connectors.indexing | GOOGLE_SEARCH_CONSOLE_REFRESH_TOKEN not set — skipping Google indexing request
+2026-12-01 14:17:56,796 | INFO    | connectors.indexing | GOOGLE_SEARCH_CONSOLE_REFRESH_TOKEN not set — skipping Google indexing request
+2026-12-01 14:17:56,797 | INFO    | __main__ | Submitted 2 URL(s) for indexing.
