@@ -15,7 +15,7 @@ This article puts both platforms side by side, covering what each one does, how 
 
 Greenhouse is an applicant tracking system built around structured hiring. Its core design premise is that consistent, criteria-based evaluation produces better decisions, so every feature, from interview kits to scorecards to reporting dashboards, is oriented around keeping hiring teams on the same rubric. Greenhouse does not publish its prices, and the cost depends on company size and is set in a sales call. It is used most often by mid-market and enterprise companies with dedicated recruiting functions, though its Core tier is available to smaller organizations.
 
-Lever is a combined ATS and recruiting CRM, and that combination is its defining characteristic. Where most applicant tracking systems treat sourcing and pipeline management as separate concerns, Lever keeps them in one platform. A recruiter can find a candidate, nurture them through automated campaigns, and track them through the full hiring pipeline without switching tools or importing records. Lever was acquired by Employ Inc. in 2022 and now sits alongside other Employ brands. Lever does not publish its prices, and the final cost depends on company size and is set in a sales call.
+Lever is a combined ATS and recruiting CRM. Where most applicant tracking systems treat sourcing and pipeline management as separate concerns, that combination sets Lever apart. A recruiter can find a candidate, nurture them through automated campaigns, and track them through the full hiring pipeline without switching tools or importing records. Lever was acquired by Employ Inc. in 2022 and now sits alongside other Employ brands. Lever does not publish its prices, and the final cost depends on company size and is set in a sales call.
 
 Both platforms are designed for companies with dedicated recruiting functions and meaningful hiring volume. Neither offers a self-service free trial, and both require annual contracts. Those similarities matter as much as the differences when you are deciding which one to pursue, or whether to pursue either.
 
@@ -57,6 +57,8 @@ Both Lever and Greenhouse require a sales conversation to get an actual price, a
 
 ## Where Greenhouse Is Strongest
 
+Greenhouse holds a clear advantage in four areas.
+
 Greenhouse built its reputation on structured hiring, and that focus shows throughout the product. Interview kits and scorecards are built into every hiring stage, so every interviewer on the team is evaluating on the same criteria, in the same format, every time. Maintaining that consistency takes real discipline, especially when different interviewers have strong opinions about how they like to run conversations, and Greenhouse makes it a default rather than something a team has to enforce manually.
 
 The reporting capabilities in Greenhouse are also a genuine strength. Teams can track pipeline metrics in real time, audit the quality of their hiring data, and surface bottlenecks at any stage. At the Plus and Pro tiers, the analytics go deeper, and the Pro tier adds Greenhouse Predicts for offer forecasting. Those dashboards are most useful to teams that report hiring outcomes to leadership or track DEI metrics, and their value increases with hiring volume.
@@ -82,6 +84,8 @@ The automated nurture campaigns are part of that same strength. A recruiter can 
 Lever also tends to price below Greenhouse at comparable company sizes. Neither publishes its prices, and each sets its fee based on company size in a sales call. Independent reporting places Lever's ranges below Greenhouse's, though the precise gap depends on a company's size and negotiating position. Teams that need a capable, integrated system but are more price-sensitive will typically find Lever the more reachable of the two. Lever also includes candidate matching, AI screening, interview transcripts, candidate loss risk alerts, and fraud prevention signals across its core platform, none of which require an add-on purchase.
 
 ## Where Lever Falls Short
+
+Lever has real strengths, but three factors give teams reason to pause.
 
 Lever's acquisition by Employ Inc. in 2022 introduced a layer of uncertainty that hasn't fully resolved. The platform has continued developing, but the roadmap now appears to reflect Employ's portfolio priorities more than the needs of Lever's own user base. For any team thinking about a multi-year commitment to an enterprise ATS, that is worth taking seriously. Switching costs in this category are high, and product direction matters as much as current features when you are committing to a platform for three or more years.
 
@@ -113,11 +117,13 @@ For recruiting teams at larger organizations with dedicated HR staff, complex ap
 
 ## Making the Most of Either Platform
 
+Once you have made the choice, the work of getting value from it begins.
+
 Whichever tool you choose, the platform is only as useful as the process behind it. Greenhouse and Lever both give you the structure to run a consistent hiring process, but neither builds that process for you. Before you go live, define your hiring stages, decide which questions every interviewer will ask, and agree on what a scorecard should capture for each role type. That work happens before you configure the tool, and doing it well means the platform enforces decisions your team has already made rather than substituting for decisions you haven't made yet.
 
-Implementation is worth taking seriously. Both platforms charge for it separately, and neither is simple to set up. Teams that train every member of the hiring team — not just the recruiters who administer the system day-to-day — get far more out of enterprise ATS software than those that don't. When hiring managers find the tool confusing, they work around it — and a bypassed ATS enforces nothing. [Understanding how an applicant tracking system works](/blog/how-does-an-applicant-tracking-system-work) before you configure one makes the setup decisions easier and the eventual adoption smoother.
+Treat implementation as seriously as the sales process. Both platforms charge for it separately, and neither is simple to set up. Teams that train every member of the hiring team — not just the recruiters who administer the system day-to-day — get far more out of enterprise ATS software than those that don't. When hiring managers find the tool confusing, they work around it, and a bypassed ATS enforces nothing. [Understanding how an applicant tracking system works](/blog/how-does-an-applicant-tracking-system-work) before you configure one makes the setup decisions easier and the eventual adoption smoother.
 
-Finally, run a structured evaluation of both tools before you sign. The platforms look similar on the surface, but the differences emerge in the daily workflow — how a recruiter moves a candidate from sourced to screened, how a hiring manager submits feedback, how a report gets built and shared. Get a live demo of each, involve the hiring managers who will use the tool daily, and press each vendor on the features you care most about. Probe those workflow details before you sign a contract, because the operational fit matters as much as the feature list.
+Finally, run a structured evaluation of both tools before you sign. The platforms look similar on the surface, but the differences emerge in the daily workflow — how a recruiter moves a candidate from sourced to screened, how a hiring manager submits feedback, how a report gets built and shared. Get a live demo of each, involve the hiring managers who will use the tool daily, and press each vendor on the features you care most about. The operational fit matters as much as the feature list, so probe those workflow details before you sign.
 
 ## Frequently asked questions
 
