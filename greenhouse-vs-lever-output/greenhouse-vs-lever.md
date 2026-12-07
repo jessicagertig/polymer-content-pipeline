@@ -13,11 +13,11 @@ This article puts both platforms side by side, covering what each one does, how 
 
 ## What Each Platform Is
 
-Greenhouse is an applicant tracking system built around structured hiring. Its core design premise is that consistent, criteria-based evaluation produces better decisions, so every feature — from interview kits to scorecards to reporting dashboards — is oriented around keeping hiring teams on the same rubric. Greenhouse does not publish its prices, and the cost depends on company size and is set in a sales call. It is used most often by mid-market and enterprise companies with dedicated recruiting functions, though its Core tier is available to smaller organizations.
+Greenhouse is an applicant tracking system built around structured hiring. Its core design premise is that consistent, criteria-based evaluation produces better decisions, so every feature, from interview kits to scorecards to reporting dashboards, is oriented around keeping hiring teams on the same rubric. Greenhouse does not publish its prices, and the cost depends on company size and is set in a sales call. It is used most often by mid-market and enterprise companies with dedicated recruiting functions, though its Core tier is available to smaller organizations.
 
-Lever is a combined ATS and recruiting CRM, and that combination is its defining characteristic. Where most applicant tracking systems treat sourcing and pipeline management as separate concerns, Lever keeps them in one platform: a recruiter can find a candidate, nurture them through automated campaigns, and track them through the full hiring pipeline without switching tools or importing records. Lever was acquired by Employ Inc. in 2022 and now sits alongside other Employ brands. Lever does not publish its prices, and the final cost depends on company size and is set in a sales call.
+Lever is a combined ATS and recruiting CRM, and that combination is its defining characteristic. Where most applicant tracking systems treat sourcing and pipeline management as separate concerns, Lever keeps them in one platform. A recruiter can find a candidate, nurture them through automated campaigns, and track them through the full hiring pipeline without switching tools or importing records. Lever was acquired by Employ Inc. in 2022 and now sits alongside other Employ brands. Lever does not publish its prices, and the final cost depends on company size and is set in a sales call.
 
-Both platforms are designed for companies with dedicated recruiting functions and meaningful hiring volume. Neither offers a self-service free trial, and both require annual contracts. Those similarities matter as much as the differences when you are deciding which one to pursue — or whether to pursue either.
+Both platforms are designed for companies with dedicated recruiting functions and meaningful hiring volume. Neither offers a self-service free trial, and both require annual contracts. Those similarities matter as much as the differences when you are deciding which one to pursue, or whether to pursue either.
 
 ## Feature Comparison at a Glance
 
@@ -67,7 +67,7 @@ Finally, Greenhouse's AI features span all three subscription tiers and cover th
 
 ## Where Greenhouse Falls Short
 
-Greenhouse's biggest limitation for many teams is the same thing that defines it — the structure. The platform is built for recruiting teams that want a consistent, documented process, and that design means certain steps — filling out required scorecard fields, moving candidates through mandatory stages, completing intake forms before a job opens — cannot be skipped even when the role or the timeline calls for a faster path. Smaller companies and startups, in particular, often find that the setup and administration overhead is heavier than their hiring volume justifies.
+Greenhouse's biggest limitation for many teams is the same thing that defines it — the structure. The platform is built for recruiting teams that want a consistent, documented process, and that design means certain steps cannot be skipped even when the role or the timeline calls for a faster path: filling out required scorecard fields, moving candidates through mandatory stages, completing intake forms before a job opens. Smaller companies and startups, in particular, often find that the setup and administration overhead is heavier than their hiring volume justifies.
 
 Pricing adds a second obstacle. Greenhouse does not publish its rates. Prospective buyers enter the evaluation process without knowing whether the tool fits their budget, and getting a number requires a sales call.
 
@@ -75,11 +75,11 @@ The Core tier, which is the most accessible entry point, also strips out some of
 
 ## Where Lever Is Strongest
 
-Lever's most distinctive capability is the native ATS and CRM in a single platform. For recruiting teams that spend serious time sourcing and building talent pipelines — not just processing inbound applicants — this is a meaningful advantage. Sourced candidates, nurtured leads, and active applicants all live in the same record, with the same communication history and the same pipeline view. There is no import step, no duplicate record, and no second tool to log into.
+Lever's most distinctive capability is the native ATS and CRM in a single platform, and for recruiting teams that spend serious time sourcing and building talent pipelines rather than just processing inbound applicants, this is a meaningful advantage. Sourced candidates, nurtured leads, and active applicants all live in the same record, with the same communication history and the same pipeline view. There is no import step, no duplicate record, and no second tool to log into, which simplifies the recruiter's daily workflow considerably.
 
 The automated nurture campaigns are part of that same strength. A recruiter can build a sequence of touchpoints for a passive candidate, track engagement, and move them into an active pipeline when the timing is right, all within Lever. For roles that are hard to fill from inbound alone, such as senior technical roles, specialized functions, and executive searches, that capability is worth having in the core platform rather than as a separate CRM integration with its own cost and maintenance burden.
 
-Lever also tends to price below Greenhouse at comparable company sizes. Neither publishes its prices, and each sets its fee based on company size in a sales call. Independent reporting places Lever's ranges below Greenhouse's, though the precise gap depends on a company's size and negotiating position. Teams that need a capable, integrated system but are more price-sensitive will typically find Lever the more reachable of the two. Beyond pricing, Lever includes candidate matching, AI screening, interview transcripts, candidate loss risk alerts, and fraud prevention signals across its core platform — none of which require an add-on purchase.
+Lever also tends to price below Greenhouse at comparable company sizes. Neither publishes its prices, and each sets its fee based on company size in a sales call. Independent reporting places Lever's ranges below Greenhouse's, though the precise gap depends on a company's size and negotiating position. Teams that need a capable, integrated system but are more price-sensitive will typically find Lever the more reachable of the two. Lever also includes candidate matching, AI screening, interview transcripts, candidate loss risk alerts, and fraud prevention signals across its core platform, none of which require an add-on purchase.
 
 ## Where Lever Falls Short
 
@@ -87,7 +87,7 @@ Lever's acquisition by Employ Inc. in 2022 introduced a layer of uncertainty tha
 
 Lever's pricing model also changed after the acquisition, moving from named tiers to a single core platform with paid add-ons. Candidate Insights, AI Screening by VONQ, and Onboarding are available as add-ons, but Lever does not publish prices for them. Ask for all-in figures before comparing proposals. The total cost of a full-featured deployment is set in a sales conversation.
 
-Structured hiring methodology is also less central to Lever's design than it is to Greenhouse's. Teams that want the platform itself to enforce evaluation consistency, through built-in scorecards tied to interview kits at every stage with required fields that keep reviewers on a common rubric, will find that Greenhouse's more opinionated design works in their favor. Lever supports structured hiring, but it does not impose it the same way.
+Structured hiring methodology is also less central to Lever's design than it is to Greenhouse's. Teams that want the platform itself to enforce evaluation consistency — through built-in scorecards tied to interview kits at every stage with required fields that keep reviewers on a common rubric — will find that Greenhouse's more opinionated design works in their favor. Lever supports structured hiring, but it does not impose it the same way.
 
 ## The ATS Satisfaction Problem Both Products Share
 
@@ -97,7 +97,7 @@ Those numbers reflect the ATS category broadly, not Greenhouse or Lever in parti
 
 ## How to Choose
 
-The right answer depends on your team's size, your recruiting model, and what you need the platform to do beyond basic pipeline management. Here is how to think through it for the three kinds of team most likely to be evaluating these tools.
+The sections below cover the three kinds of team most likely to be evaluating these tools, organized by size and recruiting model.
 
 ### Founders and early hiring managers at startups
 
@@ -113,9 +113,9 @@ For recruiting teams at larger organizations with dedicated HR staff, complex ap
 
 ## Making the Most of Either Platform
 
-Whichever tool you choose, the platform is only as useful as the process behind it. Both Greenhouse and Lever give you the structure to run a consistent hiring process, but they don't build that process for you. Before you go live, define your hiring stages, decide which questions every interviewer will ask, and agree on what a scorecard should capture for each role type. That work happens before you configure the tool, and doing it well means the platform enforces decisions your team has already made rather than substituting for decisions you haven't made yet.
+Whichever tool you choose, the platform is only as useful as the process behind it. Greenhouse and Lever both give you the structure to run a consistent hiring process, but neither builds that process for you. Before you go live, define your hiring stages, decide which questions every interviewer will ask, and agree on what a scorecard should capture for each role type. That work happens before you configure the tool, and doing it well means the platform enforces decisions your team has already made rather than substituting for decisions you haven't made yet.
 
-Implementation is worth taking seriously. Both platforms charge for it separately, and neither is simple to set up. Teams that train every member of the hiring team — not just the recruiters who administer the system day-to-day — get far more out of enterprise ATS software than those that don't. When hiring managers find the tool confusing, they work around it, and a bypassed ATS enforces nothing. [Understanding how an applicant tracking system works](/blog/how-does-an-applicant-tracking-system-work) before you configure one makes the setup decisions easier and the eventual adoption smoother.
+Implementation is worth taking seriously. Both platforms charge for it separately, and neither is simple to set up. Teams that train every member of the hiring team — not just the recruiters who administer the system day-to-day — get far more out of enterprise ATS software than those that don't. When hiring managers find the tool confusing, they work around it — and a bypassed ATS enforces nothing. [Understanding how an applicant tracking system works](/blog/how-does-an-applicant-tracking-system-work) before you configure one makes the setup decisions easier and the eventual adoption smoother.
 
 Finally, run a structured evaluation of both tools before you sign. The platforms look similar on the surface, but the differences emerge in the daily workflow — how a recruiter moves a candidate from sourced to screened, how a hiring manager submits feedback, how a report gets built and shared. Get a live demo of each, involve the hiring managers who will use the tool daily, and press each vendor on the features you care most about. Probe those workflow details before you sign a contract, because the operational fit matters as much as the feature list.
 
