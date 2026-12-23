@@ -15,7 +15,7 @@ This article walks through each step in the order you'd follow it, from writing 
 
 Hiring at a large company happens inside a system. A dedicated recruiter manages the role, an HR department owns the process, and the tools are built for high-volume work. At a small business, the system is you. You write the job post between meetings, review applications at the end of the day, and schedule interviews around everything else the week demands. The process has to fit the work, not the other way around.
 
-The costs make a structured approach worth taking seriously. SHRM puts the [average cost per hire for nonexecutive roles at $5,475](https://www.shrm.org/about/press-room/shrm-releases-2025-benchmarking-reports--how-does-your-organizat). A single mishire on top of that cost can send a small business well past $25,000 before the role is filled a second time. A structured process reduces the risk of a mishire.
+A single mishire can cost a small business well past $25,000 before the role is filled a second time, and a structured process reduces that risk. SHRM puts the [average cost per hire for nonexecutive roles at $5,475](https://www.shrm.org/about/press-room/shrm-releases-2025-benchmarking-reports--how-does-your-organizat).
 
 ## Write a clear definition of the role before anything else
 
@@ -25,7 +25,7 @@ The job description does two jobs at once. It's what candidates use to decide wh
 
 As you write the description, be direct about compensation. Candidates want to know what the role pays before they invest time in an application, and stating the range up front filters out mismatches before either side goes further. It also signals that you respect the candidate's time, which matters when you're a smaller employer competing for the same candidates as larger companies with better-known names.
 
-Separate genuine requirements from preferences. When you list twelve requirements and eight are nice-to-haves, you shrink the applicant pool. A candidate with less experience who is enthusiastic and genuinely suited to the role can outperform an experienced candidate who isn't quite right for your environment. Write the list you actually mean, and you'll spend less time screening out people who applied in good faith.
+The harder work in writing the description is separating genuine requirements from preferences. When you list twelve requirements and eight are nice-to-haves, you shrink the applicant pool. A candidate with less experience who is enthusiastic and genuinely suited to the role can outperform an experienced candidate who isn't quite right for your environment. Write the list you actually mean, and you'll spend less time screening out people who applied in good faith.
 
 ## Map out your hiring stages before the first application arrives
 
@@ -41,7 +41,7 @@ For most small business roles, four or five stages cover the full process:
 
 Some roles need a skills assessment or a second interview. Others do not. The point is to decide before the first application arrives, write it down, and follow it. That consistency protects you if a hiring decision is ever questioned and gives you a fair basis for comparison across every candidate.
 
-Map the timeline as well. How long will you accept applications? When will you schedule phone screens? How quickly after the final interview will you make a decision? A written timeline keeps the process moving and gives you something to share with candidates at the start, so they know what to expect and how long each step takes. Every candidate, hired or not, will form an impression of your business based on how fast you responded and how clearly you communicated at each step.
+Set a timeline when you map out your stages. How long will you accept applications? When will you schedule phone screens? How quickly after the final interview will you make a decision? A written timeline keeps the process moving and gives you something to share with candidates at the start, so they know what to expect and how long each step takes. Every candidate, hired or not, will form an impression of your business based on how fast you responded and how clearly you communicated at each step.
 
 ## Write a job post that attracts the right applicants
 
@@ -91,7 +91,7 @@ Reference checks are the step most small business owners skip or rush when they 
 
 Ask specific, job-relevant questions. How did the candidate handle the kind of work they will be doing in this role? Where did they do well, and where did they need support? Would you hire them again? Pay as much attention to what a reference does not say as to what they do. A reference who answers every question with cheerful generalities and no specifics is a signal worth noticing.
 
-Reach at least two references, and try to include at least one person who managed the candidate directly. If a candidate cannot provide any references from recent work, ask why. The explanation might be reasonable (a confidential situation, a company that is no longer operating) or it might tell you something important about the candidate's professional history. Either way, you are better off knowing before you extend an offer.
+Reach at least two references, and try to include at least one person who managed the candidate directly, so you get a firsthand account rather than a collegial one. If a candidate cannot provide any references from recent work, ask why. The explanation might be reasonable (a confidential situation, a company that is no longer operating) or it might tell you something important about the candidate's professional history. Either way, you are better off knowing before you extend an offer.
 
 ## Make the offer quickly and confirm it in writing
 
@@ -99,7 +99,7 @@ Once you've chosen your candidate, move without delay. Good candidates are often
 
 A written offer doesn't have to be a formal legal document, but it should be complete. The candidate should know exactly what they're agreeing to before they respond. If your business requires a background check, order it at the same point in the process for every candidate, and explain when it will happen and what it covers. Applying that step consistently protects you legally and treats every candidate the same way.
 
-Once the offer is accepted, keep communicating until the first day. New hires commonly reconsider in the gap between acceptance and their start date. A short note confirming the start date and what to expect in the first week reassures the new hire and closes off second thoughts before they take hold.
+The work is not finished once the offer is accepted. New hires commonly reconsider in the gap between acceptance and their start date. A short note confirming the start date and what to expect in the first week reassures the new hire and closes off second thoughts before they take hold.
 
 ## Treat onboarding as part of the hiring process
 
@@ -121,9 +121,9 @@ On the requirements side: revisit the job description and separate what's genuin
 
 A more structured process takes more time to set up. Writing questions in advance, defining criteria before the search begins, and documenting reasoning after every interview all add steps that feel like overhead, especially when you need the role filled in two weeks. The payoff is in decision quality and in time saved by avoiding a bad hire that sends you back through the whole process six months later.
 
-Referrals are fast and low-cost, but the pool they draw from tends to look like the people already on your team. For specialized or senior positions, broader sourcing is usually worth the extra effort. For roles where reliability and culture fit matter more than rare technical skills, referrals paired with one or two other channels often work well and move faster. The right balance depends on what the role requires.
+The sourcing question carries a similar trade-off. Referrals are fast and low-cost, but the pool they draw from tends to look like the people already on your team. For specialized or senior positions, broader sourcing is usually worth the extra effort. For roles where reliability and culture fit matter more than rare technical skills, referrals paired with one or two other channels often work well and move faster. The right balance depends on what the role requires.
 
-Being transparent about compensation attracts strong candidates and filters out mismatches early. The trade-off is that it reduces negotiating flexibility later in the process. For most small businesses, the efficiency gain from stating the range clearly — fewer mismatched applicants, a shorter negotiation, a faster close — outweighs the loss of leverage. Make this choice deliberately, not by default.
+Compensation transparency presents its own trade-off. Being transparent about compensation attracts strong candidates and filters out mismatches early. The trade-off is that it reduces negotiating flexibility later in the process. For most small businesses, the efficiency gain from stating the range clearly — fewer mismatched applicants, a shorter negotiation, a faster close — outweighs the loss of leverage. Make this choice deliberately, not by default.
 
 ## Where technology supports the process
 
@@ -137,7 +137,7 @@ For a deeper look at the structure of the hiring process itself, including what 
 
 A repeatable hiring process is more valuable than a perfect one you run only once. When you write down the job description template, the interview questions, the screening criteria, and the offer letter format, you have something a colleague can pick up, something you can improve, and something you can run faster the next time a role opens. That is how small business hiring gets better over time — through documentation and iteration, not a recruiting department.
 
-Polymer gives growing teams one place to track every stage of hiring: job post, screening, interviews, and decision, without the layers of configuration that enterprise tools require. [See how Polymer is built for small business hiring](https://www.polymer.co/applicant-tracking-for-small-business).
+Polymer gives growing teams one place to track every stage of hiring — job post, screening, interviews, and decision — without the layers of configuration that enterprise tools require. Polymer gives you one place to do that. [See how Polymer is built for small business hiring](https://www.polymer.co/applicant-tracking-for-small-business).
 
 ## Frequently asked questions
 
