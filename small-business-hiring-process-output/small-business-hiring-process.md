@@ -15,11 +15,7 @@ This article walks through each step in the order you'd follow it, from writing 
 
 Hiring at a large company happens inside a system. A dedicated recruiter manages the role, an HR department owns the process, and the tools are built for high-volume work. At a small business, the system is you. You write the job post between meetings, review applications at the end of the day, and schedule interviews around everything else the week demands. The process has to fit the work, not the other way around.
 
-The small business hiring process is the sequence of steps an owner or manager takes to fill an open role — from defining the position through to onboarding — without a dedicated recruiter. It follows a simple workflow: outline the role, advertise it, collect applications, screen them, interview candidates, and decide who to hire. Done consistently, that sequence produces defensible decisions through a repeatable process.
-
-The costs make a structured approach worth taking seriously. SHRM puts the [average cost per hire for nonexecutive roles at $5,475](https://www.shrm.org/about/press-room/shrm-releases-2025-benchmarking-reports--how-does-your-organizat). Data reported by [Inc.](https://www.inc.com/tobi-opeyemi-amure/bad-hire-cost-small-business-test-talent-hiring-hr-strategy/91458560) puts the cost of keeping a bad hire for three months at roughly $19,700 in pay and benefits alone for a business with fewer than 50 employees — before recruitment costs and lost management time. For a small business, those two figures add up to well above $25,000. A structured process reduces that risk.
-
-This article walks through each step of the small business recruitment process in the order you'd follow it, from writing a role definition before the search begins to onboarding the hire once an offer is accepted. Along the way, it covers where bias enters, what to do when qualified applicants are hard to find, and how technology fits in.
+The costs make a structured approach worth taking seriously. SHRM puts the [average cost per hire for nonexecutive roles at $5,475](https://www.shrm.org/about/press-room/shrm-releases-2025-benchmarking-reports--how-does-your-organizat). A single mishire on top of that cost can send a small business well past $25,000 before the role is filled a second time. A structured process reduces the risk of a mishire.
 
 ## Write a clear definition of the role before anything else
 
