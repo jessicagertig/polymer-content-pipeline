@@ -1,0 +1,346 @@
+2026-12-23 13:17:31,550 | INFO    | lib.content_calendar | Loaded 21 blog opportunities from blog-content-topics.csv
+2026-12-23 13:17:34,894 | INFO    | __main__ | Calendar phase (21 left): staging this week's post.
+2026-12-23 13:17:35,647 | INFO    | agents.content_generator | Generating: The Small Business Hiring Process, Step by Step
+2026-12-23 13:17:36,128 | INFO    | agents.research | Researching: The Small Business Hiring Process, Step by Step
+2026-12-23 13:17:37,095 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:17:48,680 | INFO    | lib.llm | Research call: 1 searches, 18878 in, 513 out, stop=end_turn
+2026-12-23 13:17:48,681 | INFO    | agents.research | Research, definitions: 1 searches, 261 words
+2026-12-23 13:17:49,462 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:18:13,727 | INFO    | lib.llm | Research call: 1 searches, 24627 in, 931 out, stop=end_turn
+2026-12-23 13:18:13,728 | INFO    | agents.research | Research, best practices: 1 searches, 562 words
+2026-12-23 13:18:14,492 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:18:41,496 | INFO    | lib.llm | Research call: 5 searches, 87856 in, 1290 out, stop=end_turn
+2026-12-23 13:18:41,497 | INFO    | agents.research | Research, statistics: 5 searches, 424 words
+2026-12-23 13:18:44,474 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:23:48,238 | INFO    | lib.llm | Structured call: stop=tool_use, 10546 in, 12996 out
+2026-12-23 13:23:49,598 | WARNING | agents.content_generator | To-do for the follow-up run: ['Listed link to /blog/hiring-process-steps is not a page on the site; ignore it or find the right page.']
+2026-12-23 13:23:49,599 | INFO    | agents.content_generator | Generated 3280 words, 6 FAQs
+2026-12-23 13:23:53,501 | INFO    | __main__ | Saved output: small-business-hiring-process-output/
+2026-12-23 13:23:54,617 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:24:42,473 | INFO    | lib.llm | Structured call: stop=tool_use, 8942 in, 2434 out
+2026-12-23 13:24:45,284 | INFO    | main | Saved output: small-business-hiring-process-output/
+2026-12-23 13:24:45,285 | INFO    | rewrite_opening | Opening rewritten for small-business-hiring-process: 0 -> 221 words
+2026-12-23 13:24:46,065 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:25:18,060 | INFO    | lib.llm | Structured call: stop=tool_use, 3255 in, 2705 out
+2026-12-23 13:25:18,887 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:25:31,929 | INFO    | lib.llm | Structured call: stop=tool_use, 3520 in, 1241 out
+2026-12-23 13:25:32,712 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:26:16,906 | INFO    | lib.llm | Structured call: stop=tool_use, 3255 in, 3351 out
+2026-12-23 13:26:17,688 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:26:28,789 | INFO    | lib.llm | Structured call: stop=tool_use, 3496 in, 1123 out
+2026-12-23 13:26:29,540 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:27:07,456 | INFO    | lib.llm | Structured call: stop=tool_use, 3250 in, 3126 out
+2026-12-23 13:27:08,396 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:27:23,262 | INFO    | lib.llm | Structured call: stop=tool_use, 3555 in, 1255 out
+2026-12-23 13:27:24,082 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:27:57,666 | INFO    | lib.llm | Structured call: stop=tool_use, 3232 in, 2519 out
+2026-12-23 13:27:58,539 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:28:17,030 | INFO    | lib.llm | Structured call: stop=tool_use, 3400 in, 1495 out
+2026-12-23 13:28:18,006 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:29:30,167 | INFO    | lib.llm | Structured call: stop=tool_use, 3238 in, 4823 out
+2026-12-23 13:29:31,209 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:29:47,587 | INFO    | lib.llm | Structured call: stop=tool_use, 3602 in, 1343 out
+2026-12-23 13:29:48,633 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:30:19,619 | INFO    | lib.llm | Structured call: stop=tool_use, 3228 in, 2482 out
+2026-12-23 13:30:20,737 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:30:32,001 | INFO    | lib.llm | Structured call: stop=tool_use, 3355 in, 1016 out
+2026-12-23 13:30:33,116 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:09,673 | INFO    | lib.llm | Structured call: stop=tool_use, 3231 in, 2786 out
+2026-12-23 13:31:12,625 | INFO    | main | Saved output: small-business-hiring-process-output/
+2026-12-23 13:31:12,626 | INFO    | review_post | Opening checked for small-business-hiring-process: 6 correction(s)
+2026-12-23 13:31:13,659 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:13,682 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:13,752 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:13,842 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:26,709 | INFO    | lib.llm | Structured call: stop=tool_use, 1491 in, 698 out
+2026-12-23 13:31:27,868 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:29,880 | INFO    | lib.llm | Structured call: stop=tool_use, 1706 in, 885 out
+2026-12-23 13:31:30,878 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:33,687 | INFO    | lib.llm | Structured call: stop=tool_use, 1561 in, 994 out
+2026-12-23 13:31:34,895 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:36,504 | INFO    | lib.llm | Structured call: stop=tool_use, 1533 in, 886 out
+2026-12-23 13:31:37,609 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:38,274 | INFO    | lib.llm | Structured call: stop=tool_use, 1562 in, 1349 out
+2026-12-23 13:31:39,114 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:43,251 | INFO    | lib.llm | Structured call: stop=tool_use, 1784 in, 1368 out
+2026-12-23 13:31:44,388 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:45,859 | INFO    | lib.llm | Structured call: stop=tool_use, 1576 in, 1081 out
+2026-12-23 13:31:46,781 | INFO    | lib.llm | Structured call: stop=tool_use, 1748 in, 944 out
+2026-12-23 13:31:46,805 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:47,973 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:31:50,050 | INFO    | lib.llm | Structured call: stop=tool_use, 1492 in, 642 out
+2026-12-23 13:31:57,197 | INFO    | lib.llm | Structured call: stop=tool_use, 1705 in, 730 out
+2026-12-23 13:31:58,082 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:01,702 | INFO    | lib.llm | Structured call: stop=tool_use, 1559 in, 795 out
+2026-12-23 13:32:02,577 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:04,934 | INFO    | lib.llm | Structured call: stop=tool_use, 1557 in, 954 out
+2026-12-23 13:32:05,690 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:10,314 | INFO    | lib.llm | Structured call: stop=tool_use, 1612 in, 819 out
+2026-12-23 13:32:11,121 | INFO    | lib.llm | Structured call: stop=tool_use, 1835 in, 1237 out
+2026-12-23 13:32:11,274 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:12,182 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:18,858 | INFO    | lib.llm | Structured call: stop=tool_use, 1645 in, 1159 out
+2026-12-23 13:32:20,034 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:20,713 | INFO    | lib.llm | Structured call: stop=tool_use, 1701 in, 511 out
+2026-12-23 13:32:21,526 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:25,432 | INFO    | lib.llm | Structured call: stop=tool_use, 1562 in, 785 out
+2026-12-23 13:32:26,424 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:28,011 | INFO    | lib.llm | Structured call: stop=tool_use, 1558 in, 464 out
+2026-12-23 13:32:29,042 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:36,881 | INFO    | lib.llm | Structured call: stop=tool_use, 1584 in, 1040 out
+2026-12-23 13:32:37,685 | INFO    | lib.llm | Structured call: stop=tool_use, 1745 in, 1506 out
+2026-12-23 13:32:37,880 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:39,069 | INFO    | lib.llm | Structured call: stop=tool_use, 1588 in, 1027 out
+2026-12-23 13:32:39,344 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:39,973 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:53,572 | INFO    | lib.llm | Structured call: stop=tool_use, 1709 in, 920 out
+2026-12-23 13:32:53,854 | INFO    | lib.llm | Structured call: stop=tool_use, 1563 in, 829 out
+2026-12-23 13:32:54,534 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:55,059 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:32:58,516 | INFO    | lib.llm | Structured call: stop=tool_use, 1568 in, 1035 out
+2026-12-23 13:32:59,334 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:04,376 | INFO    | lib.llm | Structured call: stop=tool_use, 1822 in, 1127 out
+2026-12-23 13:33:05,860 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:07,794 | INFO    | lib.llm | Structured call: stop=tool_use, 1611 in, 1155 out
+2026-12-23 13:33:08,869 | INFO    | lib.llm | Structured call: stop=tool_use, 1656 in, 1016 out
+2026-12-23 13:33:09,106 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:10,299 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:19,543 | INFO    | lib.llm | Structured call: stop=tool_use, 1693 in, 837 out
+2026-12-23 13:33:22,991 | INFO    | lib.llm | Structured call: stop=tool_use, 1567 in, 768 out
+2026-12-23 13:33:27,281 | INFO    | lib.llm | Structured call: stop=tool_use, 1570 in, 939 out
+2026-12-23 13:33:27,282 | INFO    | review_post | Section 2/16 checked: What makes small business hiring different, 4 correction(s)
+2026-12-23 13:33:27,283 | INFO    | review_post | Section 3/16 checked: Write a clear definition of the role before anything else, 4 correction(s)
+2026-12-23 13:33:27,283 | INFO    | review_post | Section 4/16 checked: Map out your hiring stages before the first application arrives, 4 correction(s)
+2026-12-23 13:33:27,284 | INFO    | review_post | Section 5/16 checked: Write a job post that attracts the right applicants, 1 correction(s)
+2026-12-23 13:33:27,285 | INFO    | review_post | Spent so far: $2.61: 243329 in, 75929 out, 113347 cache written, 836133 cache read, 7 searches
+2026-12-23 13:33:28,532 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:28,549 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:28,582 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:28,604 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:35,253 | INFO    | lib.llm | Structured call: stop=tool_use, 1541 in, 597 out
+2026-12-23 13:33:36,519 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:37,968 | INFO    | lib.llm | Structured call: stop=tool_use, 1605 in, 538 out
+2026-12-23 13:33:39,195 | INFO    | lib.llm | Structured call: stop=tool_use, 1525 in, 666 out
+2026-12-23 13:33:40,439 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:47,812 | INFO    | lib.llm | Structured call: stop=tool_use, 1538 in, 1045 out
+2026-12-23 13:33:48,084 | INFO    | lib.llm | Structured call: stop=tool_use, 1698 in, 1225 out
+2026-12-23 13:33:48,449 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:48,667 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:50,487 | INFO    | lib.llm | Structured call: stop=tool_use, 1573 in, 902 out
+2026-12-23 13:33:51,076 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:53,893 | INFO    | lib.llm | Structured call: stop=tool_use, 1550 in, 396 out
+2026-12-23 13:33:54,589 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:33:56,745 | INFO    | lib.llm | Structured call: stop=tool_use, 1708 in, 895 out
+2026-12-23 13:33:57,322 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:01,569 | INFO    | lib.llm | Structured call: stop=tool_use, 1526 in, 651 out
+2026-12-23 13:34:02,199 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:06,628 | INFO    | lib.llm | Structured call: stop=tool_use, 1603 in, 1069 out
+2026-12-23 13:34:07,575 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:10,146 | INFO    | lib.llm | Structured call: stop=tool_use, 1533 in, 744 out
+2026-12-23 13:34:11,063 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:11,088 | INFO    | lib.llm | Structured call: stop=tool_use, 1548 in, 929 out
+2026-12-23 13:34:12,239 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:16,140 | INFO    | lib.llm | Structured call: stop=tool_use, 1551 in, 525 out
+2026-12-23 13:34:16,855 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:19,681 | INFO    | lib.llm | Structured call: stop=tool_use, 1584 in, 929 out
+2026-12-23 13:34:21,109 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:26,004 | INFO    | lib.llm | Structured call: stop=tool_use, 1598 in, 986 out
+2026-12-23 13:34:26,269 | INFO    | lib.llm | Structured call: stop=tool_use, 1525 in, 809 out
+2026-12-23 13:34:26,793 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:26,889 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:38,961 | INFO    | lib.llm | Structured call: stop=tool_use, 1586 in, 1025 out
+2026-12-23 13:34:39,668 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:41,639 | INFO    | lib.llm | Structured call: stop=tool_use, 1525 in, 1091 out
+2026-12-23 13:34:42,731 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:46,586 | INFO    | lib.llm | Structured call: stop=tool_use, 1553 in, 1157 out
+2026-12-23 13:34:47,169 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:50,318 | INFO    | lib.llm | Structured call: stop=tool_use, 1533 in, 685 out
+2026-12-23 13:34:50,978 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:57,507 | INFO    | lib.llm | Structured call: stop=tool_use, 1563 in, 1160 out
+2026-12-23 13:34:58,086 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:58,997 | INFO    | lib.llm | Structured call: stop=tool_use, 1746 in, 1075 out
+2026-12-23 13:34:59,641 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:34:59,816 | INFO    | lib.llm | Structured call: stop=tool_use, 1560 in, 929 out
+2026-12-23 13:35:00,431 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:35:09,326 | INFO    | lib.llm | Structured call: stop=tool_use, 1521 in, 680 out
+2026-12-23 13:35:09,693 | INFO    | lib.llm | Structured call: stop=tool_use, 1549 in, 660 out
+2026-12-23 13:35:10,052 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:35:14,134 | INFO    | lib.llm | Structured call: stop=tool_use, 1525 in, 813 out
+2026-12-23 13:35:20,313 | INFO    | lib.llm | Structured call: stop=tool_use, 1534 in, 985 out
+2026-12-23 13:35:21,400 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:35:38,078 | INFO    | lib.llm | Structured call: stop=tool_use, 1527 in, 1071 out
+2026-12-23 13:35:38,079 | INFO    | review_post | Section 6/16 checked: Source candidates without a recruiting department, 4 correction(s)
+2026-12-23 13:35:38,080 | INFO    | review_post | Section 7/16 checked: Screen applications against the requirements you wrote, 4 correction(s)
+2026-12-23 13:35:38,080 | INFO    | review_post | Section 8/16 checked: Conduct structured interviews, 0 correction(s)
+2026-12-23 13:35:38,081 | INFO    | review_post | Section 9/16 checked: Where bias enters and how to reduce it, 4 correction(s)
+2026-12-23 13:35:38,083 | INFO    | review_post | Spent so far: $3.29: 287257 in, 100166 out, 113347 cache written, 1423117 cache read, 7 searches
+2026-12-23 13:35:38,859 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:35:38,899 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:35:39,020 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:35:39,144 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:35:52,249 | INFO    | lib.llm | Structured call: stop=tool_use, 1619 in, 758 out
+2026-12-23 13:35:52,916 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:35:53,380 | INFO    | lib.llm | Structured call: stop=tool_use, 1465 in, 786 out
+2026-12-23 13:35:53,914 | INFO    | lib.llm | Structured call: stop=tool_use, 1633 in, 1035 out
+2026-12-23 13:35:53,971 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:35:54,459 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:35:57,750 | INFO    | lib.llm | Structured call: stop=tool_use, 1497 in, 1038 out
+2026-12-23 13:35:58,655 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:05,379 | INFO    | lib.llm | Structured call: stop=tool_use, 1700 in, 1242 out
+2026-12-23 13:36:05,984 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:07,379 | INFO    | lib.llm | Structured call: stop=tool_use, 1569 in, 907 out
+2026-12-23 13:36:08,008 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:09,466 | INFO    | lib.llm | Structured call: stop=tool_use, 1798 in, 1300 out
+2026-12-23 13:36:10,025 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:14,351 | INFO    | lib.llm | Structured call: stop=tool_use, 1535 in, 1414 out
+2026-12-23 13:36:14,893 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:16,346 | INFO    | lib.llm | Structured call: stop=tool_use, 1487 in, 526 out
+2026-12-23 13:36:16,976 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:20,722 | INFO    | lib.llm | Structured call: stop=tool_use, 1612 in, 911 out
+2026-12-23 13:36:21,342 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:21,478 | INFO    | lib.llm | Structured call: stop=tool_use, 1478 in, 415 out
+2026-12-23 13:36:22,086 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:22,116 | INFO    | lib.llm | Structured call: stop=tool_use, 1634 in, 714 out
+2026-12-23 13:36:22,705 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:29,146 | INFO    | lib.llm | Structured call: stop=tool_use, 1515 in, 658 out
+2026-12-23 13:36:29,965 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:31,155 | INFO    | lib.llm | Structured call: stop=tool_use, 1726 in, 1054 out
+2026-12-23 13:36:31,975 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:32,976 | INFO    | lib.llm | Structured call: stop=tool_use, 1639 in, 1145 out
+2026-12-23 13:36:33,542 | INFO    | lib.llm | Structured call: stop=tool_use, 1588 in, 1166 out
+2026-12-23 13:36:33,686 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:34,240 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:36,582 | INFO    | lib.llm | Structured call: stop=tool_use, 1475 in, 408 out
+2026-12-23 13:36:37,404 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:44,627 | INFO    | lib.llm | Structured call: stop=tool_use, 1606 in, 715 out
+2026-12-23 13:36:45,424 | INFO    | lib.llm | Structured call: stop=tool_use, 1481 in, 836 out
+2026-12-23 13:36:45,561 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:46,079 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:48,664 | INFO    | lib.llm | Structured call: stop=tool_use, 1633 in, 932 out
+2026-12-23 13:36:49,472 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:57,606 | INFO    | lib.llm | Structured call: stop=tool_use, 1478 in, 657 out
+2026-12-23 13:36:58,637 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:36:58,811 | INFO    | lib.llm | Structured call: stop=tool_use, 1611 in, 1231 out
+2026-12-23 13:36:59,608 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:37:00,214 | INFO    | lib.llm | Structured call: stop=tool_use, 1789 in, 1125 out
+2026-12-23 13:37:00,919 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:37:05,418 | INFO    | lib.llm | Structured call: stop=tool_use, 1492 in, 1713 out
+2026-12-23 13:37:06,192 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:37:07,041 | INFO    | lib.llm | Structured call: stop=tool_use, 1510 in, 863 out
+2026-12-23 13:37:07,897 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:37:12,234 | INFO    | lib.llm | Structured call: stop=tool_use, 1624 in, 696 out
+2026-12-23 13:37:13,198 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:37:14,443 | INFO    | lib.llm | Structured call: stop=tool_use, 1480 in, 382 out
+2026-12-23 13:37:16,338 | INFO    | lib.llm | Structured call: stop=tool_use, 1531 in, 988 out
+2026-12-23 13:37:17,200 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:37:24,125 | INFO    | lib.llm | Structured call: stop=tool_use, 1615 in, 1301 out
+2026-12-23 13:37:25,015 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:37:27,163 | INFO    | lib.llm | Structured call: stop=tool_use, 1674 in, 1292 out
+2026-12-23 13:37:27,940 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:37:36,427 | INFO    | lib.llm | Structured call: stop=tool_use, 1487 in, 1103 out
+2026-12-23 13:37:37,100 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:37:38,466 | INFO    | lib.llm | Structured call: stop=tool_use, 1624 in, 680 out
+2026-12-23 13:37:39,512 | INFO    | lib.llm | Structured call: stop=tool_use, 1694 in, 1411 out
+2026-12-23 13:37:40,635 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:37:48,760 | INFO    | lib.llm | Structured call: stop=tool_use, 1552 in, 978 out
+2026-12-23 13:37:49,340 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:37:53,595 | INFO    | lib.llm | Structured call: stop=tool_use, 1615 in, 826 out
+2026-12-23 13:38:04,758 | INFO    | lib.llm | Structured call: stop=tool_use, 1480 in, 857 out
+2026-12-23 13:38:04,759 | INFO    | review_post | Section 10/16 checked: Check references before the final decision, 4 correction(s)
+2026-12-23 13:38:04,760 | INFO    | review_post | Section 11/16 checked: Make the offer quickly and confirm it in writing, 4 correction(s)
+2026-12-23 13:38:04,760 | INFO    | review_post | Section 12/16 checked: Treat onboarding as part of the hiring process, 4 correction(s)
+2026-12-23 13:38:04,761 | INFO    | review_post | Section 13/16 checked: When qualified applicants are hard to find, 4 correction(s)
+2026-12-23 13:38:04,763 | INFO    | review_post | Spent so far: $4.19: 344203 in, 134229 out, 113347 cache written, 2177753 cache read, 7 searches
+2026-12-23 13:38:05,509 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:05,512 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:05,579 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:10,320 | INFO    | lib.llm | Structured call: stop=tool_use, 1533 in, 347 out
+2026-12-23 13:38:11,286 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:13,450 | INFO    | lib.llm | Structured call: stop=tool_use, 1396 in, 538 out
+2026-12-23 13:38:14,247 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:18,121 | INFO    | lib.llm | Structured call: stop=tool_use, 1497 in, 693 out
+2026-12-23 13:38:19,014 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:19,580 | INFO    | lib.llm | Structured call: stop=tool_use, 1598 in, 920 out
+2026-12-23 13:38:20,331 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:21,425 | INFO    | lib.llm | Structured call: stop=tool_use, 1421 in, 673 out
+2026-12-23 13:38:22,253 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:26,614 | INFO    | lib.llm | Structured call: stop=tool_use, 1545 in, 385 out
+2026-12-23 13:38:27,389 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:29,818 | INFO    | lib.llm | Structured call: stop=tool_use, 1554 in, 972 out
+2026-12-23 13:38:30,432 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:34,119 | INFO    | lib.llm | Structured call: stop=tool_use, 1396 in, 704 out
+2026-12-23 13:38:35,239 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:37,923 | INFO    | lib.llm | Structured call: stop=tool_use, 1507 in, 451 out
+2026-12-23 13:38:38,647 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:41,531 | INFO    | lib.llm | Structured call: stop=tool_use, 1587 in, 1103 out
+2026-12-23 13:38:42,419 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:46,005 | INFO    | lib.llm | Structured call: stop=tool_use, 1435 in, 829 out
+2026-12-23 13:38:46,510 | INFO    | lib.llm | Structured call: stop=tool_use, 1547 in, 321 out
+2026-12-23 13:38:47,040 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:50,100 | INFO    | lib.llm | Structured call: stop=tool_use, 1584 in, 1004 out
+2026-12-23 13:38:50,669 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:38:56,666 | INFO    | lib.llm | Structured call: stop=tool_use, 1398 in, 581 out
+2026-12-23 13:38:57,292 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:39:04,334 | INFO    | lib.llm | Structured call: stop=tool_use, 1436 in, 690 out
+2026-12-23 13:39:04,895 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:39:04,952 | INFO    | lib.llm | Structured call: stop=tool_use, 1504 in, 798 out
+2026-12-23 13:39:06,179 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:39:12,131 | INFO    | lib.llm | Structured call: stop=tool_use, 1404 in, 419 out
+2026-12-23 13:39:12,749 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:39:18,457 | INFO    | lib.llm | Structured call: stop=tool_use, 1451 in, 644 out
+2026-12-23 13:39:19,157 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:39:21,048 | INFO    | lib.llm | Structured call: stop=tool_use, 1536 in, 1155 out
+2026-12-23 13:39:21,965 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:39:28,933 | INFO    | lib.llm | Structured call: stop=tool_use, 1407 in, 590 out
+2026-12-23 13:39:36,846 | INFO    | lib.llm | Structured call: stop=tool_use, 1502 in, 798 out
+2026-12-23 13:39:37,468 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:39:48,501 | INFO    | lib.llm | Structured call: stop=tool_use, 1551 in, 945 out
+2026-12-23 13:39:49,109 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:39:55,659 | INFO    | lib.llm | Structured call: stop=tool_use, 1496 in, 400 out
+2026-12-23 13:39:55,660 | INFO    | review_post | Section 14/16 checked: The trade-offs worth making deliberately, 4 correction(s)
+2026-12-23 13:39:55,661 | INFO    | review_post | Section 15/16 checked: Where technology supports the process, 2 correction(s)
+2026-12-23 13:39:55,662 | INFO    | review_post | Section 16/16 checked: Build a process you can run again, 4 correction(s)
+2026-12-23 13:39:55,664 | INFO    | review_post | Spent so far: $4.68: 378488 in, 150189 out, 113347 cache written, 2659904 cache read, 7 searches
+2026-12-23 13:39:58,495 | INFO    | main | Saved output: small-business-hiring-process-output/
+2026-12-23 13:39:58,497 | INFO    | review_post | Checked small-business-hiring-process: 15/16 sections; $4.68: 378488 in, 150189 out, 113347 cache written, 2659904 cache read, 7 searches
+2026-12-23 13:39:59,235 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:40:21,582 | INFO    | lib.llm | Structured call: stop=tool_use, 7705 in, 1198 out
+2026-12-23 13:40:21,583 | INFO    | review_post | Content check: faults found in small-business-hiring-process; $4.80: 386193 in, 151387 out, 133366 cache written, 2659904 cache read, 7 searches
+2026-12-23 13:40:22,888 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:42:49,910 | INFO    | lib.llm | Structured call: stop=tool_use, 9663 in, 6227 out
+2026-12-23 13:42:49,914 | INFO    | review_post | Content fixed in small-business-hiring-process: 2 listed, 0 more found by the code; $4.99: 395856 in, 157614 out, 153363 cache written, 2659904 cache read, 7 searches
+2026-12-23 13:42:50,754 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:43:12,524 | INFO    | lib.llm | Structured call: stop=tool_use, 7701 in, 1070 out
+2026-12-23 13:43:13,248 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:45:01,277 | INFO    | lib.llm | Structured call: stop=tool_use, 9018 in, 5297 out
+2026-12-23 13:45:01,278 | INFO    | review_post | Content review for small-business-hiring-process: 2 fault(s); $5.29: 412575 in, 163981 out, 193383 cache written, 2659904 cache read, 7 searches
+2026-12-23 13:45:04,117 | INFO    | main | Saved output: small-business-hiring-process-output/
+2026-12-23 13:45:04,850 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:46:25,335 | INFO    | lib.llm | Structured call: stop=tool_use, 5729 in, 4185 out
+2026-12-23 13:46:25,336 | INFO    | review_post | Transitions: 10 fault(s) in small-business-hiring-process; $5.38: 418304 in, 168166 out, 193383 cache written, 2679919 cache read, 7 searches
+2026-12-23 13:46:26,144 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:48:26,915 | INFO    | lib.llm | Structured call: stop=tool_use, 5939 in, 6146 out
+2026-12-23 13:48:26,919 | INFO    | review_post | Transitions fixed in small-business-hiring-process: 9 listed, 0 more found by the code; $5.56: 424243 in, 174312 out, 213190 cache written, 2679919 cache read, 7 searches
+2026-12-23 13:48:27,614 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:48:44,452 | INFO    | lib.llm | Structured call: stop=tool_use, 5948 in, 818 out
+2026-12-23 13:48:45,175 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:50:37,658 | INFO    | lib.llm | Structured call: stop=tool_use, 6009 in, 5662 out
+2026-12-23 13:50:37,660 | INFO    | review_post | Transition review for small-business-hiring-process: 7 fault(s); $5.77: 436200 in, 180792 out, 233146 cache written, 2699934 cache read, 7 searches
+2026-12-23 13:50:40,497 | INFO    | main | Saved output: small-business-hiring-process-output/
+2026-12-23 13:50:40,501 | WARNING | agents.content_generator | To-do after review: ['Listed link to /blog/hiring-process-steps is not a page on the site; ignore it or find the right page.']
+2026-12-23 13:50:40,516 | INFO    | main | Saved output: small-business-hiring-process-output/
+2026-12-23 13:50:40,517 | INFO    | pipeline | Rechecked small-business-hiring-process: 1 to-do item(s)
+2026-12-23 13:50:41,136 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:50:41,362 | INFO    | lib.llm | Structured call: stop=tool_use, 894 in, 33 out
+2026-12-23 13:50:41,363 | INFO    | review_post | Competitor links in small-business-hiring-process: 0 of 5 website(s)
+2026-12-23 13:50:42,295 | INFO    | review_post | Links in small-business-hiring-process: 0 dead, 1 could not be loaded, of 7
+2026-12-23 13:50:43,200 | INFO    | httpx2 | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-23 13:51:26,183 | INFO    | lib.llm | Structured call: stop=tool_use, 10069 in, 2740 out
+2026-12-23 13:51:26,185 | INFO    | suggest_graphics | Graphics for small-business-hiring-process: 7 place(s); $5.85: 447163 in, 183565 out, 233146 cache written, 2699934 cache read, 7 searches
+2026-12-23 13:51:26,187 | WARNING | review_post | 2 section(s) in small-business-hiring-process over the em dash limit, listed in small-business-hiring-process-em-dashes.md
+2026-12-23 13:51:26,972 | INFO    | connectors.sanity | Sanity draft written: drafts.small-business-hiring-process (83 blocks)
+2026-12-23 13:51:26,973 | INFO    | agents.publisher | Staged: drafts.small-business-hiring-process
+2026-12-23 13:51:28,309 | INFO    | __main__ | Saved output: small-business-hiring-process-output/
+2026-12-23 13:51:28,610 | WARNING | connectors.slack | Slack upload of small-business-hiring-process-graphics.md failed (missing_scope); posting its text in the thread instead
+2026-12-23 13:51:29,509 | WARNING | connectors.slack | Slack upload of small-business-hiring-process.md failed (missing_scope); posting its text in the thread instead
+2026-12-23 13:51:32,453 | INFO    | lib.content_calendar | Marked calendar row 14 as generated (2026-12-23T13:51:31+00:00)
