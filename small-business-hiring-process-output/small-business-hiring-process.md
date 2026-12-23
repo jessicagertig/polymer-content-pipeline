@@ -5,6 +5,12 @@ slug: small-business-hiring-process
 metaDescription: A step-by-step guide to hiring for small business owners and managers who hire without a recruiter, from defining the role to onboarding the new hire.
 mainImageAlt: A small business owner reviewing job applications at a desk, with a laptop and printed resumes, illustrating the small business hiring process
 
+Most small businesses hire the same way they handle everything else that isn't the core work: quickly, without a system, and hoping it goes well. At a company with an HR department and a recruiting team, that's not an option. At a small business, it's the default — and when it goes wrong, it's expensive. Data reported by [Inc.](https://www.inc.com/tobi-opeyemi-amure/bad-hire-cost-small-business-test-talent-hiring-hr-strategy/91458560) puts the cost of keeping a bad hire for three months at roughly $19,700 in pay and benefits alone for a business with fewer than 50 employees, before recruitment costs and lost management time.
+
+The small business hiring process is the sequence of steps an owner or manager takes to fill an open role — from defining the position through to onboarding — without a dedicated recruiter. It follows a simple workflow: outline the role, advertise it, collect applications, screen them, interview candidates, and decide who to hire. Done consistently, that sequence produces decisions you can explain and candidates you don't have to second-guess.
+
+This article walks through each step in the order you'd follow it, from writing a role definition before the search begins through screening, structured interviews, and reference checks to making the offer. It also covers where bias enters the process, what to do when qualified applicants are scarce, and how tools like an applicant tracking system fit in.
+
 ## What makes small business hiring different
 
 Hiring at a large company happens inside a system. There's an HR department, a recruiter assigned to the role, a standard process, and a tool built for high-volume work. At a small business, the system is you. You write the job post between meetings, review applications at the end of the day, and schedule interviews around everything else the week demands. The process has to fit the work, not the other way around.
