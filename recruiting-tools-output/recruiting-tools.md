@@ -5,11 +5,11 @@ slug: recruiting-tools
 metaDescription: A curated list of recruiting tools for growing teams—by job: sourcing, job distribution, ATS, screening, and scheduling. No enterprise bloat.
 mainImageAlt: A small hiring team reviewing candidate profiles on a laptop using recruiting tools in a modern office
 
-Building a hiring process without a recruiting department is disorienting. There are dozens of tools in every category, no shortage of people telling you that you need all of them, and very little guidance on what a lean stack actually looks like. Most growing teams end up paying for tools they barely open, using three browser tabs to track something that should live in one place, and losing candidates simply because nobody knew whose job it was to follow up. The teams that hire well tend to run a leaner stack than you'd expect.
+Most small hiring teams don't have a recruiting department — they have a founder, a hiring manager, and a few interviewers who each have another job to do. When a role opens, the process runs on whatever tools the team already has: a spreadsheet, an email thread, a shared drive folder someone set up during the last search. That works for the first hire or two. After that, the gaps accumulate.
 
-What separates those teams is not the tools they chose — it's the discipline to pick one tool per job in the hiring process and use it well. The problems worth solving are consistent across most growing companies: getting roles in front of the right candidates, tracking applicants without things falling through the cracks, reducing the time it takes to get from application to interview, and making a good collective decision as a team.
+When the process breaks down, it usually breaks in the same places. Candidates fall through the cracks because there's no single place to track them. Interview scheduling takes days of back-and-forth. Unqualified applicants make it to a first conversation because there was no earlier check. Good candidates go quiet because nobody followed up. These aren't recruiting department problems — they're process problems, and the right tools fix them.
 
-This article covers five recruitment tools — one for each stage of the hiring process — that growing teams without a dedicated recruiter actually use. The list covers job distribution with LinkedIn Jobs, outbound sourcing with LinkedIn Recruiter Lite, candidate tracking and evaluation with Polymer, pre-interview screening with Typeform, and interview scheduling with Calendly. After the list, there's a short framework for picking among them.
+This article covers five recruiting tools organized by the job each does in the hiring process — distribution, tracking, screening, and scheduling — along with a short framework for deciding which combination is right for your team.
 
 ## LinkedIn Jobs: Distributing Your Roles Where Candidates Look
 
