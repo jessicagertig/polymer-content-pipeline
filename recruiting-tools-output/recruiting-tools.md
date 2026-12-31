@@ -5,11 +5,11 @@ slug: recruiting-tools
 metaDescription: A curated list of recruiting tools for growing teams—by job: sourcing, job distribution, ATS, screening, and scheduling. No enterprise bloat.
 mainImageAlt: A small hiring team reviewing candidate profiles on a laptop using recruiting tools in a modern office
 
-Most small hiring teams don't have a recruiting department — they have a founder, a hiring manager, and a few interviewers who each have another job to do. When a role opens, the process runs on whatever tools the team already has: a spreadsheet, an email thread, a shared drive folder someone set up during the last search. That works for the first hire or two. After that, the gaps accumulate.
+Most small hiring teams don't have a recruiting department — they have a founder, a hiring manager, and a few interviewers who each have another job to do. When a role opens, the process runs on whatever tools the team already has — a spreadsheet, an email thread, a shared drive folder someone set up during the last search. That works for the first hire or two. When the team grows and hiring picks up, the cracks start to show.
 
-When the process breaks down, it usually breaks in the same places. Candidates fall through the cracks because there's no single place to track them. Interview scheduling takes days of back-and-forth. Unqualified applicants make it to a first conversation because there was no earlier check. Good candidates go quiet because nobody followed up. These aren't recruiting department problems — they're process problems, and the right tools fix them.
+The process breaks in predictable places. Candidates fall through the cracks because there's no single place to track them. Interview scheduling takes days of back-and-forth. Screening falls to the first conversation because nothing filters applicants beforehand. Good candidates stop responding because no one followed up. Each of those gaps has a tool built for it.
 
-This article covers five recruiting tools organized by the job each does in the hiring process — distribution, tracking, screening, and scheduling — along with a short framework for deciding which combination is right for your team.
+This article covers five recruiting tools organized by the job each does in the hiring process: distribution, tracking, screening, and scheduling. It also includes a short framework for deciding which tools belong in your stack.
 
 ## LinkedIn Jobs: Distributing Your Roles Where Candidates Look
 
