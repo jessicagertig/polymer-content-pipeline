@@ -15,11 +15,9 @@ This article covers five recruiting tools organized by the job each does in the 
 
 LinkedIn Jobs is LinkedIn's job distribution product. Any company can post a role to LinkedIn's member network and receive applications directly. For many professional and knowledge-work roles, it's the first place a job post should go — the network reaches hundreds of millions of members, and LinkedIn's search and alert infrastructure means qualified candidates can find a role even if they weren't actively looking for it.
 
-The free tier lets you post one role at a time, keeps it live for up to 14 days, and caps incoming applications at 10 to 30 candidates. That's a reasonable place to start for a company filling its first few roles. When you need faster results or more applicants, you can promote a role with a daily budget and LinkedIn moves the post higher in search results, sends direct alerts to matched candidates, and shows it more broadly across the site. LinkedIn does not publish its pricing for promoted posts and gives no fixed minimum. You set the daily budget yourself.
+The free tier lets you post one role at a time, keeps it live for up to 14 days, and caps incoming applications at 10 to 30 candidates — a reasonable place to start for a company filling its first few roles. When you need faster results or more applicants, you can promote a role with a daily budget and LinkedIn moves the post higher in search results, sends direct alerts to matched candidates, and shows it more broadly across the site. LinkedIn does not publish its pricing for promoted posts and gives no fixed minimum. You set the daily budget yourself.
 
-For roles in tech, finance, marketing, design, and professional services, LinkedIn Jobs puts your post in front of a network that reaches hundreds of millions of members. Trade roles, hourly positions, and highly specialized technical roles in niche industries tend to draw better-matched applicants on targeted boards, where candidates search specifically for those roles. The free post gets you into LinkedIn's network, but the free tier caps incoming applications at 10 to 30 and expires after 14 days — the same limits described above — so it works best when you're filling professional roles occasionally rather than hiring at volume.
-
-For a small team filling professional roles a few times a year, the free tier is a reasonable starting point. For teams hiring on a faster cadence, the promoted option is worth budgeting for on roles where reach matters.
+Trade roles, hourly positions, and highly specialized technical roles in niche industries tend to draw better-matched applicants on targeted boards, where candidates search specifically for those roles.
 
 **When to use it:** LinkedIn Jobs belongs in the stack of any company posting professional or knowledge-work roles where candidates are likely to be active on LinkedIn. It distributes to a large audience quickly, and the free tier is a low-risk place to start. Add a budget when you need a faster fill or higher applicant volume than the free post delivers.
 
@@ -39,11 +37,11 @@ Recruiter Lite does not track candidates through a hiring process, which matters
 
 Between $170 and $270 per seat per month, Recruiter Lite is a meaningful expense for a growing team. The strongest case for it is a targeted, time-limited search for a role where the right person is not going to apply on their own. For teams doing occasional hiring across roles where applicants do come in through job posts, the cost is harder to justify month over month.
 
-**When to use it** — Recruiter Lite belongs in the stack when you're filling a senior or specialized role where the right candidate is unlikely to apply on their own. Use it for specific searches rather than as a permanent fixture in a lean hiring stack.
+**When to use it:** Use it for specific searches rather than as a permanent fixture in a lean hiring stack.
 
-**What it does well** — InMail reaches passive candidates who would never see a job post. The search filters are genuinely powerful for narrowing a large network to a targeted list of people worth reaching out to.
+**What it does well:** InMail reaches passive candidates who would never see a job post. The search filters are genuinely powerful for narrowing a large network to a targeted list of people worth reaching out to.
 
-**Where it falls short** — The per-seat cost is high relative to what you get for occasional hiring. The 30 InMail credits per seat per month put a ceiling on outreach volume, and Lite doesn't integrate with most applicant tracking systems, so sourced candidates have to be moved manually into your pipeline.
+**Where it falls short:** The 30 InMail credits per seat per month put a ceiling on outreach volume, and Lite doesn't integrate with most applicant tracking systems, so sourced candidates have to be moved manually into your pipeline.
 
 ## Typeform: Screening Candidates Before the First Interview
 
